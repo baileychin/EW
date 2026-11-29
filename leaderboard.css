@@ -1,0 +1,31 @@
+
+.lb-wrap {
+    text-align: center;
+    padding: 25px;
+}
+
+
+.lb-tabs {
+    margin: 15px 0 25px;
+}
+
+
+.lb-tab {
+    padding: 10px 20px;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+
+.lb-tab[aria-selected="true"] {
+    font-weight: bold;
+    border-bottom: 2px solid;
+}
+
+
+.lb-entry {
+    margin-bottom: 30px;
+}
