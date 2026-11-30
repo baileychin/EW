@@ -102,16 +102,111 @@ html[data-theme="dark"] {
     top: calc(100% + 8px);
     right: 0;
     width: 160px;
-    min-height: 48px;
+    display: none;
+    padding: 6px;
     border: 1px solid #aaa;
     border-radius: 5px;
     background: #fff;
     box-shadow: 0 4px 10px #0003;
 }
 
+.more-menu[open] .more-menu-panel {
+    display: block;
+}
+
+.newsletter-open-button {
+    width: 100%;
+    padding: 8px;
+    border: 0;
+    border-radius: 3px;
+    background: transparent;
+    color: #222;
+    cursor: pointer;
+    text-align: left;
+}
+
+.newsletter-open-button:hover,
+.newsletter-open-button:focus-visible {
+    background: #eee;
+}
+
 html[data-theme="dark"] .more-menu-panel {
     border-color: #555;
     background: #222;
+}
+
+html[data-theme="dark"] .newsletter-open-button {
+    color: #f5f5f5;
+}
+
+html[data-theme="dark"] .newsletter-open-button:hover,
+html[data-theme="dark"] .newsletter-open-button:focus-visible {
+    background: #383838;
+}
+
+.newsletter-dialog {
+    width: min(440px, calc(100% - 32px));
+    max-width: none;
+    margin: auto;
+    padding: 24px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    background: var(--page-background, #fff);
+    color: var(--page-text, #222);
+    box-shadow: 0 12px 40px #0005;
+}
+
+.newsletter-dialog::backdrop {
+    background: #0008;
+}
+
+.newsletter-dialog__close {
+    float: right;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font-size: 24px;
+    line-height: 1;
+}
+
+.newsletter-dialog h2 {
+    margin: 0 32px 12px 0;
+}
+
+.newsletter-dialog p {
+    margin-bottom: 16px;
+}
+
+.newsletter-form label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.newsletter-form input {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    background: var(--page-background, #fff);
+    color: var(--page-text, #222);
+}
+
+.newsletter-form button[type="submit"],
+.newsletter-confirmation button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    background: #347a2a;
+    color: #fff;
+    cursor: pointer;
+}
+
+.newsletter-dialog button:focus-visible,
+.newsletter-form input:focus-visible {
+    outline: 2px solid #7abf64;
+    outline-offset: 2px;
 }
 
 .theme-toggle {

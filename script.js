@@ -3,6 +3,70 @@ const themeRoot = document.documentElement;
 const savedTheme = localStorage.getItem(themeStorageKey);
 themeRoot.dataset.theme = savedTheme === "dark" ? "dark" : "light";
 
+document.querySelectorAll(".more-menu").forEach(menu => {
+    const panel = menu.querySelector(".more-menu-panel");
+
+    if (!panel) {
+        return;
+    }
+
+    const updatePanelVisibility = () => {
+        panel.setAttribute("aria-hidden", String(!menu.open));
+    };
+
+    updatePanelVisibility();
+    menu.addEventListener("toggle", updatePanelVisibility);
+
+    const newsletterButton = document.createElement("button");
+    newsletterButton.className = "newsletter-open-button";
+    newsletterButton.type = "button";
+    newsletterButton.textContent = "Newsletter";
+    panel.append(newsletterButton);
+
+    const dialog = document.createElement("dialog");
+    dialog.className = "newsletter-dialog";
+    dialog.setAttribute("aria-labelledby", "newsletter-title");
+    dialog.innerHTML = `
+        <button class="newsletter-dialog__close" type="button" aria-label="Close">&times;</button>
+        <h2 id="newsletter-title">Newsletter signup</h2>
+        <p>Get updates about endangered wildlife and conservation.</p>
+        <form class="newsletter-form">
+            <label for="newsletter-email">Email address</label>
+            <input id="newsletter-email" name="email" type="email" autocomplete="email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <div class="newsletter-confirmation" role="status" hidden>
+            <p>Thanks for your interest! This signup is a demo, so no email was sent.</p>
+            <button type="button">Close</button>
+        </div>
+    `;
+    document.body.append(dialog);
+
+    const form = dialog.querySelector(".newsletter-form");
+    const confirmation = dialog.querySelector(".newsletter-confirmation");
+    const closeButton = dialog.querySelector(".newsletter-dialog__close");
+
+    newsletterButton.addEventListener("click", () => {
+        menu.open = false;
+        form.hidden = false;
+        confirmation.hidden = true;
+        dialog.showModal();
+    });
+
+    closeButton.addEventListener("click", () => dialog.close());
+    confirmation.querySelector("button").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", event => {
+        if (event.target === dialog) {
+            dialog.close();
+        }
+    });
+    form.addEventListener("submit", event => {
+        event.preventDefault();
+        form.hidden = true;
+        confirmation.hidden = false;
+    });
+});
+
 const themeToggle = document.querySelector(".theme-toggle");
 
 if (themeToggle) {
