@@ -32,12 +32,23 @@
         </div>
     </nav>
     <!-- NAV-BAR END -->
-    <!-- PAGE START -->
-     <h1 style="font-size:60px;text-align: center;">Australia</h1>
-     <h2  style="margin-top: 170px;font-size: 50px;text-align: center;"><a href="Australia/Southern-Cassowary.html">Southern Cassowary</a></h2>
-     <h2  style = "margin-top:170px;font-size: 50px;text-align: center;"> <a href = "Australia/Numbat.html">Numbat</a></h2>
-
-    
+    <main class="animal-catalog">
+        <header class="animal-catalog__heading">
+            <p class="animal-catalog__eyebrow">Explore wildlife</p>
+            <h1>Australia</h1>
+            <p>Meet some of Australia's remarkable wildlife and discover the challenges they face.</p>
+        </header>
+        <section class="animal-catalog__grid" aria-label="Animals of Australia">
+            <a class="animal-card" href="Australia/Southern-Cassowary.html">
+                <img class="animal-card__image" src="https://animals.sandiegozoo.org/sites/default/files/2017-12/cassowary-01.jpg" alt="Southern Cassowary">
+                <div class="animal-card__body"><h2>Southern Cassowary</h2><span class="animal-card__arrow" aria-hidden="true">&rarr;</span></div>
+            </a>
+            <a class="animal-card" href="Australia/Numbat.html">
+                <img class="animal-card__image" src="https://images.squarespace-cdn.com/content/v1/5308542ce4b0dd985a42b5ef/f0beae63-9b8e-4aec-a182-9f19e7daaee9/746452276_1431703038990897_2719597862558392191_n.jpg" alt="Numbat">
+                <div class="animal-card__body"><h2>Numbat</h2><span class="animal-card__arrow" aria-hidden="true">&rarr;</span></div>
+            </a>
+        </section>
+    </main>
 
     <script src="../script.js"></script>
 </body>

@@ -1,31 +1,53 @@
 
-.lb-wrap {
-    text-align: center;
-    padding: 25px;
+.leaderboard-catalog {
+    padding-top: clamp(36px, 6vw, 64px);
 }
-
 
 .lb-tabs {
-    margin: 15px 0 25px;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 0 28px;
 }
-
 
 .lb-tab {
-    padding: 10px 20px;
-    border: none;
-    background: none;
-    color: inherit;
+    padding: 10px 18px;
+    border: 1px solid var(--catalog-border, #e0e6dc);
+    border-radius: 999px;
+    background: var(--catalog-card, #fff);
+    color: var(--page-text, #222);
     font: inherit;
     cursor: pointer;
+    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
-
 
 .lb-tab[aria-selected="true"] {
-    font-weight: bold;
-    border-bottom: 2px solid;
+    border-color: #347a2a;
+    background: #347a2a;
+    color: #fff;
+    font-weight: 700;
 }
 
+.lb-tab:focus-visible {
+    outline: 3px solid #347a2a;
+    outline-offset: 3px;
+}
 
-.lb-entry {
-    margin-bottom: 30px;
+.lb-entry__place {
+    margin: 0 0 5px;
+    color: #347a2a;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+html[data-theme="dark"] .lb-entry__place {
+    color: #8bc77a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lb-tab {
+        transition: none;
+    }
 }

@@ -114,7 +114,9 @@ html[data-theme="dark"] {
     display: block;
 }
 
+.more-menu-link,
 .newsletter-open-button {
+    display: block;
     width: 100%;
     padding: 8px;
     border: 0;
@@ -122,10 +124,14 @@ html[data-theme="dark"] {
     background: transparent;
     color: #222;
     cursor: pointer;
+    font: inherit;
     text-align: left;
+    text-decoration: none;
 }
 
+.more-menu-link:hover,
 .newsletter-open-button:hover,
+.more-menu-link:focus-visible,
 .newsletter-open-button:focus-visible {
     background: #eee;
 }
@@ -135,11 +141,14 @@ html[data-theme="dark"] .more-menu-panel {
     background: #222;
 }
 
+html[data-theme="dark"] .more-menu-link,
 html[data-theme="dark"] .newsletter-open-button {
     color: #f5f5f5;
 }
 
+html[data-theme="dark"] .more-menu-link:hover,
 html[data-theme="dark"] .newsletter-open-button:hover,
+html[data-theme="dark"] .more-menu-link:focus-visible,
 html[data-theme="dark"] .newsletter-open-button:focus-visible {
     background: #383838;
 }

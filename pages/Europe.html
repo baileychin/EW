@@ -32,12 +32,23 @@
         </div>
     </nav>
     <!-- NAV-BAR END -->
-    <!-- PAGE START -->
-     <h1 style="font-size:60px;text-align: center;">Europe</h1>
-     <h2 style="margin-top: 170px;font-size: 50px;text-align: center;"><a href = "Europe/European-Eel.html">European Eel</a></h2>
-     <h2 style="margin-top: 170px;font-size: 50px;text-align: center;"><a href = "Europe/European-Mink.html">European Mink</a></h2>
-
-    
+    <main class="animal-catalog">
+        <header class="animal-catalog__heading">
+            <p class="animal-catalog__eyebrow">Explore wildlife</p>
+            <h1>Europe</h1>
+            <p>Meet some of Europe's remarkable wildlife and discover the challenges they face.</p>
+        </header>
+        <section class="animal-catalog__grid" aria-label="Animals of Europe">
+            <a class="animal-card" href="Europe/European-Eel.html">
+                <img class="animal-card__image" src="https://www.wwt.org.uk/uploads/images/2024-08-05/eel-2-717x403px.jpg" alt="European Eel">
+                <div class="animal-card__body"><h2>European Eel</h2><span class="animal-card__arrow" aria-hidden="true">&rarr;</span></div>
+            </a>
+            <a class="animal-card" href="Europe/European-Mink.html">
+                <img class="animal-card__image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Fe737voY_AgnHPg-aSzqC2bW9WUrCcAFZlAL4Mboi48q4FaaaunxubM&s=10" alt="European Mink">
+                <div class="animal-card__body"><h2>European Mink</h2><span class="animal-card__arrow" aria-hidden="true">&rarr;</span></div>
+            </a>
+        </section>
+    </main>
 
     <script src="../script.js"></script>
 </body>

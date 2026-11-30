@@ -32,12 +32,23 @@
         </div>
     </nav>
     <!-- NAV-BAR END -->
-    <!-- PAGE START -->
-     <h1 style="font-size:60px;text-align: center;">Africa</h1>
-     <h2 style="margin-top: 170px;font-size: 50px;text-align: center;"><a href = "Africa/African-Wild-Dog.html">African Wild Dog</a></h2>
-     <h2 style="margin-top: 170px;font-size: 50px;text-align: center;"><a href = "Africa/Black-Rhino.html">Black Rhino</a></h2>
-
-    
+    <main class="animal-catalog">
+        <header class="animal-catalog__heading">
+            <p class="animal-catalog__eyebrow">Explore wildlife</p>
+            <h1>Africa</h1>
+            <p>Meet some of Africa's remarkable wildlife and discover the challenges they face.</p>
+        </header>
+        <section class="animal-catalog__grid" aria-label="Animals of Africa">
+            <a class="animal-card" href="Africa/African-Wild-Dog.html">
+                <img class="animal-card__image" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQppNT6nHbUUUZ4Ig4olJsopUr0x_s0B4ue5bmKr6o_84N4mZHt" alt="African Wild Dog">
+                <div class="animal-card__body"><h2>African Wild Dog</h2><span class="animal-card__arrow" aria-hidden="true">&rarr;</span></div>
+            </a>
+            <a class="animal-card" href="Africa/Black-Rhino.html">
+                <img class="animal-card__image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Ly2SN9WreDIU7v7I9gsdrFMOfW9dVx2yMvosG_0_9w&s=10" alt="Black Rhino">
+                <div class="animal-card__body"><h2>Black Rhino</h2><span class="animal-card__arrow" aria-hidden="true">&rarr;</span></div>
+            </a>
+        </section>
+    </main>
 
     <script src="../script.js"></script>
 </body>

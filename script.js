@@ -17,6 +17,12 @@ document.querySelectorAll(".more-menu").forEach(menu => {
     updatePanelVisibility();
     menu.addEventListener("toggle", updatePanelVisibility);
 
+    const leaderboardLink = document.createElement("a");
+    leaderboardLink.className = "more-menu-link";
+    leaderboardLink.href = new URL("leaderboard.html", document.currentScript.src).href;
+    leaderboardLink.textContent = "Leaderboard";
+    panel.append(leaderboardLink);
+
     const newsletterButton = document.createElement("button");
     newsletterButton.className = "newsletter-open-button";
     newsletterButton.type = "button";
