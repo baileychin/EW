@@ -1,6 +1,6 @@
 const donationForm = document.querySelector(".donation-form");
 // Add the second Venmo username here when it is available.
-const venmoRecipients = ["Bailey-chin","Juliet-Gichuhi"];
+const venmoRecipients = ["Bailey-chin","Bailey-chin"];
 
 if (donationForm) {
     const recipientSelect = donationForm.querySelector("#donation-recipient");
